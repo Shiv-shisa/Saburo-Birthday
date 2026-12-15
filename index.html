@@ -74,6 +74,7 @@
   copy.id = 'dialogCopy'; copy.className = 'dialog-copy'; copy.setAttribute('role','button'); copy.setAttribute('tabindex','0');
   copy.setAttribute('aria-label','点击可直接显示完整对话');
   const live = document.getElementById('live');
+  const pageTitles = {"zh":"三郎的生日惊喜","en":"Saburo's Birthday Surprise","ja":"三郎への誕生日サプライズ","ko":"내 동생을 위한 생일 서프라이즈"};
   const locales = [
     {key:'zh',lang:'zh-CN',font:'font-zh',dialog:'今天是三郎那家伙的生日，哥哥让我回家的时候记得带上蛋糕，可以帮我挑选一下款式吗？',start:'没问题～开始吧！'},
     {key:'en',lang:'en',font:'font-latin',dialog:"So, it's Saburo's birthday today.\nNii-Chan reminded me to bring a cake home. Help me pick one out?",start:"Sure! Let's begin!"},
@@ -118,7 +119,7 @@
         const btn=document.createElement('button');btn.type='button';btn.id='languageButton';btn.className='layer-button language-button';btn.setAttribute('aria-label','切换语言：简体中文');btn.disabled=true;
         btn.style.cssText=`left:${item.x/meta.width*100}%;top:${item.y/meta.height*100}%;width:${item.w/meta.width*100}%;height:${item.h/meta.height*100}%;`;
         const img=document.createElement('img');img.src='./assets/'+item.exported;img.alt='';btn.appendChild(img);scene.appendChild(btn);
-        btn.addEventListener('click',()=>{if(!dialogueComplete)return;press(btn);localeIndex=(localeIndex+1)%locales.length;const item=locales[localeIndex];document.documentElement.lang=item.lang;btn.setAttribute('aria-label','切换语言：'+['简体中文','English','日本語','한국어'][localeIndex]);setFont(copy,item);copy.textContent=item.dialog;copy.classList.remove('is-typing');copy.classList.add('is-visible','is-complete');fitText(copy,dialogMax(),dialogMin());updateButtonText(item)});
+        btn.addEventListener('click',()=>{if(!dialogueComplete)return;press(btn);localeIndex=(localeIndex+1)%locales.length;const item=locales[localeIndex];document.documentElement.lang=item.lang;document.title=pageTitles[item.key];scene.setAttribute('aria-label',document.title);btn.setAttribute('aria-label','切换语言：'+['简体中文','English','日本語','한국어'][localeIndex]);setFont(copy,item);copy.textContent=item.dialog;copy.classList.remove('is-typing');copy.classList.add('is-visible','is-complete');fitText(copy,dialogMax(),dialogMin());updateButtonText(item)});
       }else if(item.name==='对话框'){
         const img=document.createElement('img');img.className='art dialog-panel';img.alt='';img.src='./assets/'+item.exported;img.style.left=(item.x/meta.width*100)+'%';img.style.top=(item.y/meta.height*100)+'%';img.style.width=(item.w/meta.width*100)+'%';img.style.height=(item.h/meta.height*100)+'%';img.style.zIndex=item.cssZ;scene.appendChild(img);
         const box=document.createElement('div');box.appendChild(copy);scene.appendChild(box);
