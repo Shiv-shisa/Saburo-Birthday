@@ -1,0 +1,912 @@
+{
+  "width": 750,
+  "height": 1334,
+  "layers": [
+    {
+      "index": 0,
+      "name": "格纹背景",
+      "rect": [
+        -115,
+        -366,
+        1677,
+        1195
+      ],
+      "opacity": 255,
+      "clipping": 0,
+      "flags": 8,
+      "section": "",
+      "channels": [
+        {
+          "id": -1,
+          "length": 98537,
+          "compression": 1
+        },
+        {
+          "id": 0,
+          "length": 104184,
+          "compression": 1
+        },
+        {
+          "id": 1,
+          "length": 104175,
+          "compression": 1
+        },
+        {
+          "id": 2,
+          "length": 104182,
+          "compression": 1
+        }
+      ],
+      "exported": "layer-00.png"
+    },
+    {
+      "index": 1,
+      "name": "花边背景",
+      "rect": [
+        66,
+        39,
+        1123,
+        714
+      ],
+      "opacity": 255,
+      "clipping": 0,
+      "flags": 8,
+      "section": "",
+      "channels": [
+        {
+          "id": -1,
+          "length": 26623,
+          "compression": 1
+        },
+        {
+          "id": 0,
+          "length": 19822,
+          "compression": 1
+        },
+        {
+          "id": 1,
+          "length": 20459,
+          "compression": 1
+        },
+        {
+          "id": 2,
+          "length": 21099,
+          "compression": 1
+        }
+      ],
+      "exported": "layer-01.png"
+    },
+    {
+      "index": 2,
+      "name": "人物1",
+      "rect": [
+        323,
+        201,
+        1171,
+        794
+      ],
+      "opacity": 255,
+      "clipping": 1,
+      "flags": 8,
+      "section": "",
+      "channels": [
+        {
+          "id": -1,
+          "length": 25477,
+          "compression": 1
+        },
+        {
+          "id": 0,
+          "length": 87230,
+          "compression": 1
+        },
+        {
+          "id": 1,
+          "length": 99931,
+          "compression": 1
+        },
+        {
+          "id": 2,
+          "length": 102848,
+          "compression": 1
+        }
+      ],
+      "exported": "layer-02.png"
+    },
+    {
+      "index": 3,
+      "name": "人物描边",
+      "rect": [
+        319,
+        197,
+        1123,
+        794
+      ],
+      "opacity": 255,
+      "clipping": 0,
+      "flags": 8,
+      "section": "",
+      "channels": [
+        {
+          "id": -1,
+          "length": 33018,
+          "compression": 1
+        },
+        {
+          "id": 0,
+          "length": 84855,
+          "compression": 1
+        },
+        {
+          "id": 1,
+          "length": 98810,
+          "compression": 1
+        },
+        {
+          "id": 2,
+          "length": 102376,
+          "compression": 1
+        }
+      ],
+      "exported": "layer-03.png"
+    },
+    {
+      "index": 4,
+      "name": "人物2",
+      "rect": [
+        323,
+        201,
+        1078,
+        794
+      ],
+      "opacity": 255,
+      "clipping": 0,
+      "flags": 8,
+      "section": "",
+      "channels": [
+        {
+          "id": -1,
+          "length": 21875,
+          "compression": 1
+        },
+        {
+          "id": 0,
+          "length": 81518,
+          "compression": 1
+        },
+        {
+          "id": 1,
+          "length": 94075,
+          "compression": 1
+        },
+        {
+          "id": 2,
+          "length": 98098,
+          "compression": 1
+        }
+      ],
+      "exported": "layer-04.png"
+    },
+    {
+      "index": 5,
+      "name": "</Layer group>",
+      "rect": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "opacity": 255,
+      "clipping": 0,
+      "flags": 24,
+      "section": {
+        "key": "lsct",
+        "type": 3
+      },
+      "channels": [
+        {
+          "id": 0,
+          "length": 2,
+          "compression": 0
+        },
+        {
+          "id": 0,
+          "length": 2,
+          "compression": 0
+        },
+        {
+          "id": 0,
+          "length": 2,
+          "compression": 0
+        },
+        {
+          "id": 0,
+          "length": 2,
+          "compression": 0
+        }
+      ],
+      "exported": null
+    },
+    {
+      "index": 6,
+      "name": "开始按钮(2)",
+      "rect": [
+        1164,
+        128,
+        1289,
+        618
+      ],
+      "opacity": 255,
+      "clipping": 0,
+      "flags": 8,
+      "section": "",
+      "channels": [
+        {
+          "id": -1,
+          "length": 3769,
+          "compression": 1
+        },
+        {
+          "id": 0,
+          "length": 3784,
+          "compression": 1
+        },
+        {
+          "id": 1,
+          "length": 3975,
+          "compression": 1
+        },
+        {
+          "id": 2,
+          "length": 3599,
+          "compression": 1
+        }
+      ],
+      "exported": "layer-06.png"
+    },
+    {
+      "index": 7,
+      "name": "文本1",
+      "rect": [
+        1204,
+        198,
+        1250,
+        560
+      ],
+      "opacity": 255,
+      "clipping": 0,
+      "flags": 8,
+      "section": "",
+      "channels": [
+        {
+          "id": -1,
+          "length": 6592,
+          "compression": 1
+        },
+        {
+          "id": 0,
+          "length": 2860,
+          "compression": 1
+        },
+        {
+          "id": 1,
+          "length": 2860,
+          "compression": 1
+        },
+        {
+          "id": 2,
+          "length": 2860,
+          "compression": 1
+        }
+      ],
+      "exported": "layer-07.png"
+    },
+    {
+      "index": 8,
+      "name": "开始按钮",
+      "rect": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "opacity": 255,
+      "clipping": 0,
+      "flags": 24,
+      "section": {
+        "key": "lsct",
+        "type": 1
+      },
+      "channels": [
+        {
+          "id": -1,
+          "length": 2,
+          "compression": 0
+        },
+        {
+          "id": 0,
+          "length": 2,
+          "compression": 0
+        },
+        {
+          "id": 1,
+          "length": 2,
+          "compression": 0
+        },
+        {
+          "id": 2,
+          "length": 2,
+          "compression": 0
+        }
+      ],
+      "exported": null
+    },
+    {
+      "index": 9,
+      "name": "</Layer group>",
+      "rect": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "opacity": 255,
+      "clipping": 0,
+      "flags": 24,
+      "section": {
+        "key": "lsct",
+        "type": 3
+      },
+      "channels": [
+        {
+          "id": 0,
+          "length": 2,
+          "compression": 0
+        },
+        {
+          "id": 0,
+          "length": 2,
+          "compression": 0
+        },
+        {
+          "id": 0,
+          "length": 2,
+          "compression": 0
+        },
+        {
+          "id": 0,
+          "length": 2,
+          "compression": 0
+        }
+      ],
+      "exported": null
+    },
+    {
+      "index": 10,
+      "name": "对话框",
+      "rect": [
+        53,
+        35,
+        372,
+        464
+      ],
+      "opacity": 255,
+      "clipping": 0,
+      "flags": 8,
+      "section": "",
+      "channels": [
+        {
+          "id": -1,
+          "length": 5101,
+          "compression": 1
+        },
+        {
+          "id": 0,
+          "length": 8213,
+          "compression": 1
+        },
+        {
+          "id": 1,
+          "length": 8194,
+          "compression": 1
+        },
+        {
+          "id": 2,
+          "length": 7863,
+          "compression": 1
+        }
+      ],
+      "exported": "layer-10.png"
+    },
+    {
+      "index": 11,
+      "name": "文本2",
+      "rect": [
+        120,
+        86,
+        273,
+        415
+      ],
+      "opacity": 255,
+      "clipping": 0,
+      "flags": 8,
+      "section": "",
+      "channels": [
+        {
+          "id": -1,
+          "length": 21353,
+          "compression": 1
+        },
+        {
+          "id": 0,
+          "length": 8883,
+          "compression": 1
+        },
+        {
+          "id": 1,
+          "length": 8883,
+          "compression": 1
+        },
+        {
+          "id": 2,
+          "length": 8883,
+          "compression": 1
+        }
+      ],
+      "exported": "layer-11.png"
+    },
+    {
+      "index": 12,
+      "name": "对话框",
+      "rect": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "opacity": 255,
+      "clipping": 0,
+      "flags": 24,
+      "section": {
+        "key": "lsct",
+        "type": 2
+      },
+      "channels": [
+        {
+          "id": -1,
+          "length": 2,
+          "compression": 0
+        },
+        {
+          "id": 0,
+          "length": 2,
+          "compression": 0
+        },
+        {
+          "id": 1,
+          "length": 2,
+          "compression": 0
+        },
+        {
+          "id": 2,
+          "length": 2,
+          "compression": 0
+        }
+      ],
+      "exported": null
+    },
+    {
+      "index": 13,
+      "name": "</Layer group>",
+      "rect": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "opacity": 255,
+      "clipping": 0,
+      "flags": 24,
+      "section": {
+        "key": "lsct",
+        "type": 3
+      },
+      "channels": [
+        {
+          "id": 0,
+          "length": 2,
+          "compression": 0
+        },
+        {
+          "id": 0,
+          "length": 2,
+          "compression": 0
+        },
+        {
+          "id": 0,
+          "length": 2,
+          "compression": 0
+        },
+        {
+          "id": 0,
+          "length": 2,
+          "compression": 0
+        }
+      ],
+      "exported": null
+    },
+    {
+      "index": 14,
+      "name": "星星5",
+      "rect": [
+        1102,
+        639,
+        1190,
+        729
+      ],
+      "opacity": 255,
+      "clipping": 0,
+      "flags": 8,
+      "section": "",
+      "channels": [
+        {
+          "id": -1,
+          "length": 1945,
+          "compression": 1
+        },
+        {
+          "id": 0,
+          "length": 750,
+          "compression": 1
+        },
+        {
+          "id": 1,
+          "length": 750,
+          "compression": 1
+        },
+        {
+          "id": 2,
+          "length": 750,
+          "compression": 1
+        }
+      ],
+      "exported": "layer-14.png"
+    },
+    {
+      "index": 15,
+      "name": "星星4",
+      "rect": [
+        1123,
+        46,
+        1148,
+        71
+      ],
+      "opacity": 255,
+      "clipping": 0,
+      "flags": 8,
+      "section": "",
+      "channels": [
+        {
+          "id": -1,
+          "length": 300,
+          "compression": 1
+        },
+        {
+          "id": 0,
+          "length": 187,
+          "compression": 1
+        },
+        {
+          "id": 1,
+          "length": 187,
+          "compression": 1
+        },
+        {
+          "id": 2,
+          "length": 187,
+          "compression": 1
+        }
+      ],
+      "exported": "layer-15.png"
+    },
+    {
+      "index": 16,
+      "name": "星星3",
+      "rect": [
+        646,
+        18,
+        710,
+        82
+      ],
+      "opacity": 255,
+      "clipping": 0,
+      "flags": 8,
+      "section": "",
+      "channels": [
+        {
+          "id": -1,
+          "length": 1197,
+          "compression": 1
+        },
+        {
+          "id": 0,
+          "length": 502,
+          "compression": 1
+        },
+        {
+          "id": 1,
+          "length": 502,
+          "compression": 1
+        },
+        {
+          "id": 2,
+          "length": 502,
+          "compression": 1
+        }
+      ],
+      "exported": "layer-16.png"
+    },
+    {
+      "index": 17,
+      "name": "星星2",
+      "rect": [
+        44,
+        643,
+        120,
+        720
+      ],
+      "opacity": 255,
+      "clipping": 0,
+      "flags": 8,
+      "section": "",
+      "channels": [
+        {
+          "id": -1,
+          "length": 1403,
+          "compression": 1
+        },
+        {
+          "id": 0,
+          "length": 609,
+          "compression": 1
+        },
+        {
+          "id": 1,
+          "length": 609,
+          "compression": 1
+        },
+        {
+          "id": 2,
+          "length": 609,
+          "compression": 1
+        }
+      ],
+      "exported": "layer-17.png"
+    },
+    {
+      "index": 18,
+      "name": "星星1",
+      "rect": [
+        34,
+        13,
+        93,
+        72
+      ],
+      "opacity": 255,
+      "clipping": 0,
+      "flags": 8,
+      "section": "",
+      "channels": [
+        {
+          "id": -1,
+          "length": 964,
+          "compression": 1
+        },
+        {
+          "id": 0,
+          "length": 474,
+          "compression": 1
+        },
+        {
+          "id": 1,
+          "length": 474,
+          "compression": 1
+        },
+        {
+          "id": 2,
+          "length": 474,
+          "compression": 1
+        }
+      ],
+      "exported": "layer-18.png"
+    },
+    {
+      "index": 19,
+      "name": "星星",
+      "rect": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "opacity": 255,
+      "clipping": 0,
+      "flags": 24,
+      "section": {
+        "key": "lsct",
+        "type": 2
+      },
+      "channels": [
+        {
+          "id": -1,
+          "length": 2,
+          "compression": 0
+        },
+        {
+          "id": 0,
+          "length": 2,
+          "compression": 0
+        },
+        {
+          "id": 1,
+          "length": 2,
+          "compression": 0
+        },
+        {
+          "id": 2,
+          "length": 2,
+          "compression": 0
+        }
+      ],
+      "exported": null
+    },
+    {
+      "index": 20,
+      "name": "三郎Q版",
+      "rect": [
+        365,
+        17,
+        563,
+        218
+      ],
+      "opacity": 255,
+      "clipping": 0,
+      "flags": 8,
+      "section": "",
+      "channels": [
+        {
+          "id": -1,
+          "length": 3625,
+          "compression": 1
+        },
+        {
+          "id": 0,
+          "length": 11832,
+          "compression": 1
+        },
+        {
+          "id": 1,
+          "length": 13277,
+          "compression": 1
+        },
+        {
+          "id": 2,
+          "length": 13363,
+          "compression": 1
+        }
+      ],
+      "exported": "layer-20.png"
+    },
+    {
+      "index": 21,
+      "name": "帽子",
+      "rect": [
+        173,
+        561,
+        314,
+        672
+      ],
+      "opacity": 255,
+      "clipping": 0,
+      "flags": 8,
+      "section": "",
+      "channels": [
+        {
+          "id": -1,
+          "length": 1366,
+          "compression": 1
+        },
+        {
+          "id": 0,
+          "length": 3004,
+          "compression": 1
+        },
+        {
+          "id": 1,
+          "length": 3046,
+          "compression": 1
+        },
+        {
+          "id": 2,
+          "length": 3038,
+          "compression": 1
+        }
+      ],
+      "exported": "layer-21.png"
+    },
+    {
+      "index": 22,
+      "name": "蛋糕",
+      "rect": [
+        823,
+        67,
+        983,
+        197
+      ],
+      "opacity": 255,
+      "clipping": 0,
+      "flags": 8,
+      "section": "",
+      "channels": [
+        {
+          "id": -1,
+          "length": 1583,
+          "compression": 1
+        },
+        {
+          "id": 0,
+          "length": 3620,
+          "compression": 1
+        },
+        {
+          "id": 1,
+          "length": 3991,
+          "compression": 1
+        },
+        {
+          "id": 2,
+          "length": 3635,
+          "compression": 1
+        }
+      ],
+      "exported": "layer-22.png"
+    },
+    {
+      "index": 23,
+      "name": "语言按钮",
+      "rect": [
+        41,
+        600,
+        151,
+        710
+      ],
+      "opacity": 255,
+      "clipping": 0,
+      "flags": 8,
+      "section": "",
+      "channels": [
+        {
+          "id": -1,
+          "length": 2843,
+          "compression": 1
+        },
+        {
+          "id": 0,
+          "length": 4487,
+          "compression": 1
+        },
+        {
+          "id": 1,
+          "length": 4488,
+          "compression": 1
+        },
+        {
+          "id": 2,
+          "length": 3740,
+          "compression": 1
+        }
+      ],
+      "exported": "layer-23.png"
+    }
+  ]
+}

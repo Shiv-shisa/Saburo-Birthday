@@ -1,0 +1,22 @@
+#scene,#bakery{transition:opacity .5s,filter .5s}
+#scene.depart,#bakery.enter{opacity:0;filter:blur(12px);pointer-events:none}
+#bakery{position:fixed;left:50%;top:50%;width:750px;height:1334px;transform:translate(-50%,-50%) scale(var(--zoom));isolation:isolate;user-select:none;-webkit-user-select:none;color:white}
+#bakery img{display:block;pointer-events:none;-webkit-user-drag:none}
+#bakery .piece,#bakery button,.tray,.caption{position:absolute}
+#bakery button{border:none;padding:0;background:none;cursor:pointer;touch-action:manipulation}
+#bakery button:focus-visible{outline:4px solid white;outline-offset:2px}
+#bakery button:active{transform:scale(.94)}
+#bakery .sticker{touch-action:none;pointer-events:auto;cursor:grab}
+#bakery .sticker:active{cursor:grabbing}
+.tray{overflow-x:auto;overflow-y:hidden;scrollbar-width:none;overscroll-behavior:contain;touch-action:pan-x;cursor:grab}
+.tray::-webkit-scrollbar{display:none}
+#bakery .option{display:grid;place-items:center;touch-action:pan-x;border-radius:30px}
+.option img{width:132px;height:132px;object-fit:contain}
+#bakery .option[aria-pressed=true]{box-shadow:inset 0 0 0 6px #e58a36}
+.caption{white-space:pre;text-align:center;line-height:1.2;pointer-events:none}
+.controls,.ending{position:absolute;inset:0;transition:opacity .52s;pointer-events:none}
+.controls button,.controls .tray{pointer-events:auto}
+.faded{opacity:0}
+.faded *{pointer-events:none!important}
+#streamers{position:fixed;inset:0;overflow:hidden;pointer-events:none}
+#streamers img{position:absolute;top:0}
